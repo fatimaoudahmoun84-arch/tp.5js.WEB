@@ -1,0 +1,11 @@
+var nombre1= parseInt(prompt("entrer nombre1"));
+var nombre2= parseInt(prompt("entrer nombre2"));
+let somme = nombre1 + nombre2;
+let difference = nombre1 - nombre2;
+let produit = nombre1 * nombre2;
+let quotient = nombre1 / nombre2;
+alert("la somme est:"+somme);
+console.log("somme:"+somme);
+console.log("difference:"+difference);
+console.log("produit:"+produit);
+console.log("quotient:"+quotient);
